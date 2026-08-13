@@ -5,17 +5,26 @@ This project is a Windows Server 2019 home lab built to develop hands-on experie
 
 The lab was created in a virtual environment and focuses on configuring and managing common Windows Server services and environments.
 
-Skills and Technologies
-Windows Server 2019
-Active Directory Domain Services
-Group Policy
-PowerShell
-User and Group Management
-Windows Troubleshooting
-VirtualBox / Virtualization
+In addition to working with Windows Server 2019, I have hands-on experience using and troubleshooting different Windows operating systems, including Windows XP and Windows 7.
+
+# Skills and Technologies i Used
+
+- Windows Server 2019
+- Windows 10
+- Windows XP
+- Windows 7
+- Active Directory Domain Services
+- DNS
+- DHCP
+- Group Policy
+- PowerShell
+- User and Group Management
+- Windows Troubleshooting
+- VirtualBox / Virtualization
+- .msi Deployment
 
 
--- What I Did --
+# -- What I Did --
 Installed and configured Windows Server 2019.
 Created and managed an Active Directory domain.
 Created and managed users, groups, and organisational units.
