@@ -1,4 +1,4 @@
-# Windows Server 2019 Home Lab
+# Windows Server 2019 Home Lab with Legacy Support
 Overview
 
 This project is a Windows Server 2019 home lab built to develop hands-on experience in IT administration, system management, and troubleshooting.
